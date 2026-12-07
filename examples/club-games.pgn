@@ -1,0 +1,38 @@
+[Event "Club night"]
+[Site "Online"]
+[Date "2026.11.03"]
+[White "alice"]
+[Black "bob"]
+[Result "1-0"]
+[WhiteElo "1612"]
+[BlackElo "1580"]
+[ECO "C50"]
+[Opening "Italian Game"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 1-0
+
+[Event "Club night"]
+[Site "Online"]
+[Date "2026.11.10"]
+[White "bob"]
+[Black "alice"]
+[Result "1/2-1/2"]
+[WhiteElo "1578"]
+[BlackElo "1618"]
+[ECO "B20"]
+[Opening "Sicilian Defense"]
+
+1. e4 c5 2. Nf3 d6 1/2-1/2
+
+[Event "Club night"]
+[Site "Online"]
+[Date "2026.11.17"]
+[White "alice"]
+[Black "carol"]
+[Result "0-1"]
+[WhiteElo "1615"]
+[BlackElo "1702"]
+[ECO "D02"]
+[Opening "Queen's Pawn Game"]
+
+1. d4 d5 2. Nf3 Nf6 0-1
